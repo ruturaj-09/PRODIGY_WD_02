@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Stopwatch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="outer-circle">
+            <div class="inner-circle">
+                <div class="time-display" id="timeDisplay">00:00:00</div>
+            </div>
+        </div>
+        
+        <div class="buttons">
+            <button id="startBtn" class="btn start">START</button>
+            <button id="pauseBtn" class="btn pause">PAUSE</button>
+            <button id="resetBtn" class="btn reset">RESET</button>
+            <button id="lapBtn" class="btn lap">LAP</button>
+        </div>
+
+        <div class="laps-container">
+            <ul id="lapsList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
